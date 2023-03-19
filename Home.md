@@ -15,7 +15,7 @@ ccFireworks uses a few key concepts to store and manage firework data:
 **Sequencer** A group of effects or shots assigned to Mortars with timing. *Not yet implemented*.   
 
 ### Shots
-Each shot is a single firework, typically being one rocket. There are a few sub-types: `VANILLA_ROCKET` `VANILLA_PROJECTILE` `VANILLA_PARTICLE` *Not yet implemented* and `CUSTOM_FIREWORK` *not yet implemented.    
+Each shot is a single firework, typically being one rocket. There are a few sub-types: `VANILLA_ROCKET` `VANILLA_PROJECTILE` `VANILLA_PARTICLE` *Not yet implemented* and `CUSTOM_FIREWORK` *not yet implemented*.    
 
 Each shot has options to control the speed and flight time, as well as custimisable random factors.    
 They can be fired from by command, or are used to build Effects.
