@@ -3,7 +3,7 @@ Welcome to the ccFireworks-support wiki!
 ccFireworks expands on vanilla fireworks to open up finer control for creating displays.    
 While this plugin aims to make fireworks *easier* some technical knowledge is still required.    
 
-ccFireworks does not currently include an editor for vanilla rockets - you'll need to either craft fireworks manually or use another plugin to create vanilla effects. (eg. essentials' `/fireworks` command or FireWorkMaker)
+ccFireworks does not currently include an editor for vanilla rockets - you'll need to either craft fireworks manually or use another plugin to create vanilla effects. (eg. essentials' `/firework` command or FireWorkMaker)
 
 
 ## Basic Concepts
