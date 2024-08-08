@@ -33,5 +33,7 @@ Mainly a shorthand to avoid repeatedly entering the same coordinates.
 
 Future versions may allow for in-world mortars that can be fired with redstone. 
 
-### Sequencers
-Sequencers are not yet implemented, they will be able to time and trigger many shots and effects to manage a full display. 
+### Sequences
+A sequence allows you to time and trigger Shots, Effects and other sequences.
+
+Once created, you add 'cues' to the sequence, each of which has a delay, angle override as well as options to select which mortars to fire from. 
