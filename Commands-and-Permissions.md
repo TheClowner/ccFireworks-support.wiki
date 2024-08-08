@@ -33,3 +33,10 @@ Multiple mortars can be specified with commas seperating `name1,name2,name3` etc
 `/ccfrw mortar create <name>` - create a mortar    
 `/ccfrw mortar delete <name>` - delete a mortar    
 `/ccfrw mortar setLoc <name> [world] <x> <y> <z> <direction NSEW>` - set the location of a mortar, including which direction to apply angles in.     
+
+### Sequence
+`/ccfrw sequence create <name>` - Create a sequence
+`/ccfrw sequence delete <name>` - Delete a sequence
+`/ccfrw sequence edit <name>` - Open the Sequence editor GUI
+`/ccfrw sequence clone <name> <newName>` - Create a clone of a sequence
+`/ccfrw sequence fire <name>` - Trigger a sequence to fire it's cues
