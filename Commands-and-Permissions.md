@@ -1,4 +1,4 @@
-The main command for ccFireworks is `/ccfirework` or one of it's aliases: `/ccfrw /ccfireworks`
+The main command for ccFireworks is `/ccfirework` or one of it's aliases: `/ccfrw /ccfireworks /frw /fw`
 
 At present, there is only one permission - `ccFireworks.command.use` for all commands.    
 All commands, unless otherwise noted, should work from console and command blocks.    
