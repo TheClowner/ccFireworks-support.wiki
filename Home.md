@@ -5,7 +5,7 @@ While this plugin aims to make fireworks *easier* some technical knowledge is st
 
 ccFireworks does not currently include an editor for vanilla rockets - you'll need to either craft fireworks manually or use another plugin to create vanilla effects. (eg. essentials' `/firework` command or FireWorkMaker)
 
-As the plugin is still in development, some elements are not yet implemented. The best way to build a fireworks display as it stands now is to build whatever shots and effects you need, and then trigger them through commands - likely with command blocks.    
+As the plugin is still in development, some elements are not yet implemented or, in need of polish.
 
 ## Basic Concepts
 ccFireworks uses a few key concepts to store and manage firework data: 
@@ -14,6 +14,9 @@ ccFireworks uses a few key concepts to store and manage firework data:
 **Effect** A chain of shots fired from the same location.    
 **Mortar** An in-world location where fireworks can be shot from.    
 **Sequencer** A group of effects or shots assigned to Mortars with timing. 
+
+### Bundled Items
+ccFireworks currently comes with a selection of pre-made shots to get you started. These cannot be edited directly, but can be cloned in order to modify. 
 
 ### Shots
 Each shot is a single firework, typically being one rocket. There are a few sub-types: `VANILLA_ROCKET` `VANILLA_PROJECTILE` `VANILLA_PARTICLE` *Not yet implemented* and `CUSTOM_FIREWORK` *not yet implemented*.    
