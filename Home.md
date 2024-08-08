@@ -13,7 +13,7 @@ ccFireworks uses a few key concepts to store and manage firework data:
 **Shot** A single firework shot, ie. one rocket.    
 **Effect** A chain of shots fired from the same location.    
 **Mortar** An in-world location where fireworks can be shot from.    
-**Sequencer** A group of effects or shots assigned to Mortars with timing. *Not yet implemented*.   
+**Sequencer** A group of effects or shots assigned to Mortars with timing. 
 
 ### Shots
 Each shot is a single firework, typically being one rocket. There are a few sub-types: `VANILLA_ROCKET` `VANILLA_PROJECTILE` `VANILLA_PARTICLE` *Not yet implemented* and `CUSTOM_FIREWORK` *not yet implemented*.    
@@ -34,6 +34,12 @@ Mainly a shorthand to avoid repeatedly entering the same coordinates.
 Future versions may allow for in-world mortars that can be fired with redstone. 
 
 ### Sequences
-A sequence allows you to time and trigger Shots, Effects and other sequences.
+A sequence is the main way of sequencing a fireworks display. 
 
-Once created, you add 'cues' to the sequence, each of which has a delay, angle override as well as options to select which mortars to fire from. 
+Each sequence contains a series of 'cues' - each of which can trigger either:
+- A Shot
+- An Effect
+- Another Sequence
+
+Each cue has a set delay in ticks from the last, as well as a control for angles. 
+Shots and Effects will also need allocating to mortars, multiple can be selected for each cue. 
