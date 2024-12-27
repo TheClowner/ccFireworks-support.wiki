@@ -1,4 +1,8 @@
-![ccFireworks - Minecraft fireworks sequencer plugin](https://clownercraft.net/static/images/ccFireworks/ccFireworks-mainBanner.png)
+![ccFireworks - Minecraft fireworks sequencer plugin](https://clownercraft.net/static/images/ccFireworks/ccFireworks-mainBanner.png)   
+
+[Support Discord Server](https://discord.gg/zr5jStNQAn)    
+[Buy on Spigot]() ✪ [Buy on BuiltByBit]() ✪ [Buy on Polymart]()   
+
 
 ## About ccFireworks
 
