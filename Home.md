@@ -11,7 +11,10 @@ While this plugin aims to make fireworks *easier* some technical knowledge is st
 
 ccFireworks does not currently include an editor for vanilla rockets - you'll need to either craft fireworks manually or use another plugin to create vanilla effects. (eg. essentials' `/firework` command or FireWorkMaker)
 
-As the plugin is still in development, some elements are not yet implemented or, in need of polish.
+**Support is only offered for Minecraft servers running 1.20 through 1.21.4, and only Spigot or Paper.**
+**Other server forks are not officially supported.**
+
+Originally built for the [Clownercraft Network](https://clownercraft.net/)
 
 ## Basic Concepts
 ccFireworks uses a few key concepts to store and manage firework data: 
