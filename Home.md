@@ -15,19 +15,3 @@ ccFireworks does not currently include an editor for vanilla rockets - you'll ne
 **Other server forks are not officially supported.**
 
 Originally built for the [Clownercraft Network](https://clownercraft.net/)
-
-## Basic Concepts
-ccFireworks uses a few key concepts to store and manage firework data: 
-
-> **[Shot](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)**    
-> A single firework shot, ie. one rocket.    
-> **[Effect](https://github.com/TheClowner/ccFireworks-support/wiki/Effect)**   
-> A chain of shots fired from the same location.    
-> **[Mortar](https://github.com/TheClowner/ccFireworks-support/wiki/Mortar)**   
-> An in-world location where fireworks can be shot from.    
-> **[Sequence](https://github.com/TheClowner/ccFireworks-support/wiki/Sequence)** 
-> A group of effects, shots or other sequences assigned to Mortars with timing.
-
-### Bundled Items
-ccFireworks provides a wide range of built-in Shots and Effects, to help you start creating displays quickly!   
-These cannot be edited directly, but you can clone them to create your own version.
