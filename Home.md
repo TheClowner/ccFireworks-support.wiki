@@ -1,4 +1,4 @@
-# Welcome to the ccFireworks-support wiki!
+![ccFireworks - Minecraft fireworks sequencer plugin](https://clownercraft.net/static/images/ccFireworks/ccFireworks-mainBanner.png)
 
 ## About ccFireworks
 
