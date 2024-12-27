@@ -1,4 +1,6 @@
-Welcome to the ccFireworks-support wiki!
+# Welcome to the ccFireworks-support wiki!
+
+## About ccFireworks
 
 ccFireworks expands on vanilla fireworks to open up finer control for creating displays.    
 While this plugin aims to make fireworks *easier* some technical knowledge is still required.    
