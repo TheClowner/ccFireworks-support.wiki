@@ -19,7 +19,7 @@ Originally built for the [Clownercraft Network](https://clownercraft.net/)
 ## Basic Concepts
 ccFireworks uses a few key concepts to store and manage firework data: 
 
-**Shot** A single firework shot, ie. one rocket.    
+**[Shot](https://github.com/TheClowner/ccFireworks-support/wiki/Shots)** A single firework shot, ie. one rocket.    
 **Effect** A chain of shots fired from the same location.    
 **Mortar** An in-world location where fireworks can be shot from.    
 **Sequencer** A group of effects or shots assigned to Mortars with timing. 
