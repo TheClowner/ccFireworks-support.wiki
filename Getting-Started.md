@@ -3,7 +3,7 @@ ccFireworks is a powerful sequencing tool for minecraft fireworks.
 
 This page serves as a guide to help you create your first display with the plugin - so will skip over some of the complexities. 
 
-## Some basic concepts
+# Basic Concepts
 ccFireworks uses a few key concepts to store and manage firework data: 
 
 **[Shot](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)**    
@@ -28,7 +28,7 @@ ccFireworks uses a few key concepts to store and manage firework data:
 **[Sequence](https://github.com/TheClowner/ccFireworks-support/wiki/Sequence)** 
 > A group of effects, shots or other sequences assigned to Mortars with timing.
 
-## Setting up a display
+# Setting up a display
 
 To create a display, we'll setup where we want the fireworks to launch from, then create a sequence that will spawn the fireworks at those locations:
 
@@ -37,7 +37,7 @@ To create a display, we'll setup where we want the fireworks to launch from, the
 > Simply use a / in the name to create a folder - e.g. `myFireworkShow/redShot` would be an item called 'redShot' inside the 'myFireworkShow' folder. 
 > This can be useful to group together your shots, effects, mortars and sequences for each show, or have similar types together. 
 
-### Setup your firing positions
+## Setup your firing positions
 How you layout your firing positions is up to you, but for each single point a firework may launch from:
 
 Stand in the location and use **`/frw mortar create <name>`**
@@ -49,7 +49,7 @@ Use the command `/frw mortar setAngle <name> <angle>` to do this. Angle should b
 
 You can also use `/frw mortar setLoc <x> <y> <z>` to update the 
 
-### Create sequences
+## Create sequences
 Now you've got somewhere to launch the fireworks, let's setup a sequence.
 
 Create your sequence using: `/frw sequence create <name>`   
@@ -64,7 +64,7 @@ Once you've added a few cues to your sequence, hit the test fire button in the t
 
 You can then trigger your display with `/frw sequence fire <name>`
 
-### Create your own Shots and Effects
+## Create your own Shots and Effects
 
 If the built in shots and effects don't quite do what you want, you can create your own.
 You can either build them from scratch, or clone the built in ones to modify:
@@ -85,6 +85,6 @@ See the [Shot page](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)
 You can then edit the effect with `/frw effect edit <name>`
 See the [Effect page](https://github.com/TheClowner/ccFireworks-support/wiki/Effect) of this wiki for more info.
 
-### Triggering Music
+## Triggering Music
 For the moment, the best way to trigger music in time with your display is to create a `command` cue in your sequence, which starts your music.   
 Integration with OpenAudioMC and NoteBlockAPI is planned, but not yet implemented. 
