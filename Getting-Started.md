@@ -7,26 +7,26 @@ This page serves as a guide to help you create your first display with the plugi
 ccFireworks uses a few key concepts to store and manage firework data: 
 
 **[Shot](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)**    
-> A single firework shot, ie. one rocket.    
-> There are three main types: `ROCKET`, `PROJECTILE` and `PARTICLE`, which relates to what is spawned in the game:
+A single firework shot, ie. one rocket.    
+There are three main types: `ROCKET`, `PROJECTILE` and `PARTICLE`, which relates to what is spawned in the game:
 > * `ROCKET` types use the vanilla firework rocket explosions
 > * `PROJECTILE` types will spawn a minecraft entity and fire it into the air
 > * `PARTICLE` spawns minecraft particles
-> 
-> ccFireworks has a range of shots that come with the plugin, though you can make your own too!   
-> The built in shots roughly follow real-world names for firework effects.   
+
+ccFireworks has a range of shots that come with the plugin, though you can make your own too!   
+The built in shots roughly follow real-world names for firework effects.   
 
 **[Effect](https://github.com/TheClowner/ccFireworks-support/wiki/Effect)**   
-> A chain of shots fired from the same location.    
-> Each shot has it's own delay and angle control - allowing creation of fans and zipper cakes. 
-> 
-> ccFireworks has a range of effects that come with the plugin, though you can also create your own!
+A chain of shots fired from the same location.    
+Each shot has it's own delay and angle control - allowing creation of fans and zipper cakes. 
+
+ccFireworks has a range of effects that come with the plugin, though you can also create your own!
 
 **[Mortar](https://github.com/TheClowner/ccFireworks-support/wiki/Mortar)**   
-> An in-world location where fireworks can be shot from.    
+An in-world location where fireworks can be shot from.    
 
 **[Sequence](https://github.com/TheClowner/ccFireworks-support/wiki/Sequence)** 
-> A group of effects, shots or other sequences assigned to Mortars with timing.
+A group of effects, shots or other sequences assigned to Mortars with timing.
 
 # Setting up a display
 
