@@ -32,7 +32,7 @@ A group of effects, shots or other sequences assigned to Mortars with timing.
 
 To create a display, we'll setup where we want the fireworks to launch from, then create a sequence that will spawn the fireworks at those locations:
 
-> **A note on naming**
+> **A note on naming**   
 > All items within ccFireworks support using a folder structure in names. 
 > Simply use a / in the name to create a folder - e.g. `myFireworkShow/redShot` would be an item called 'redShot' inside the 'myFireworkShow' folder. 
 > This can be useful to group together your shots, effects, mortars and sequences for each show, or have similar types together. 
