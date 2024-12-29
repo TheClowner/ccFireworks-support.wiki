@@ -7,7 +7,7 @@
   The safety zone can often take the form of natural features, like a lake or river. 
 * Make sure your spectators are within 64 blocks of all the mortars, as this is how far firework explosions can render.
 
-![Launch Field Layout Example]()
+![Launch Field Layout Example](https://clownercraft.net/static/images/ccFireworks/ccFireworks-firingLayoutExample.png)
 > An example field layout, similar to the one used for ccFireworks' demo displays
 
 ## Effect Design
