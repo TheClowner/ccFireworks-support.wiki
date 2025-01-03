@@ -53,11 +53,8 @@ A range of other shots, including TNT explosions and Strobe effects.
 ### TNT
 ![TNT]()
 
-### Strobe
-![Strobes]()
-
-### Salutes
-![Salutes]()
+### Strobes and Salutes
+![Strobes & Salutes]()
 
 ### Particle Shells
 ![Particle Shells]()
