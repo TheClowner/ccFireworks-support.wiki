@@ -2,7 +2,7 @@
 In ccFireworks, a shot represents a single firework effect. E.g. a single comet, mine, rocket or shell.    
 Shots can be used to create [Effects](https://github.com/TheClowner/ccFireworks-support/wiki/effect), or directly fired in [Sequences](https://github.com/TheClowner/ccFireworks-support/wiki/sequence).   
 
-ccFireworks comes with over 300 built in shots, but you can create your own.    
+ccFireworks comes with over 900 built in shots, but you can create your own.    
 Built in shots, as much as possible, follow real-world naming of firework effects.   
 
 ### Shot Types
