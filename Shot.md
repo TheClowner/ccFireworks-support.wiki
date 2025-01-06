@@ -35,3 +35,64 @@ ccFireworks has a GUI based shot editor - which allows you to change the followi
 * **Angle Random**: A random factor applied to the shot's launch angle.
 * **Particle Trail**: For `ROCKET` or `PROJECTILE` shots, this adds a trail of particles that follows the shot. For `PARTICLE` shots this sets which particle / particle Data to use.
 * **Glow**: Whether the launched firework/entity should Glow and in what colour. 
+
+# Built In Shots
+You can find images below showing what each type of built in shot looks like:
+Many of these have multiple variations for colour or flight time. 
+
+## Comets 
+A single firework star fired into the air from the ground, often with a trail of sparks/particles following it.   
+Available in a range of colours with various trail particle types.   
+
+### Coloured Comets
+![Colour Comet Demo Gif]()
+Available with or without particle trail.
+> *Use invisible light blocks in the air to illuminate the particles for best effect
+
+### Other Comet Trails
+![Comet Trail Demo Gif]()
+Each trail type has versions with different coloured stars.
+
+## Fountains
+Showers of sparks launched from the ground.   
+
+### Particle Fountains
+![Fountain Demo Gif]()
+
+### Jets
+![Jet Demo Gif]()
+A single burst of particles, creating a mine like effect
+
+### Waterfalls
+![Waterfall Demo Gif]()
+Falling particles
+
+# Mines
+A single burst of sparks launched from the ground.   
+
+### Single Colour Mines
+![Mine Demo Single Colour]()
+Each colour is available as 'Mini' 'Plain' or 'Trail' types.
+
+### Multi Colour Mines
+![Mine Demo Multi Colour]()
+Each colour is available as 'Mini' 'Plain' or 'Trail' types.
+
+## Shells
+Firework explosion, detonating in the air after being launched from the ground. 
+
+### Single Colour
+
+### Multi Colour
+
+## Special
+A range of other shots, including TNT explosions and Strobe effects. 
+
+### TNT
+![TNT]()
+
+### Strobes and Salutes
+![Strobes & Salutes]()
+
+### Particle Shells
+![Particle Shells]()
