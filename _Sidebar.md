@@ -17,7 +17,7 @@ Key Concepts
 
 Store Pages   
 [SpigotMC](https://www.spigotmc.org/resources/ccfireworks-%C2%BB-advanced-firework-sequencer-%C2%BB-1-20-1-21-4.121814/)   
-[BuiltByBit]() Coming Soon!   
+[BuiltByBit](https://builtbybit.com/resources/ccfireworks-advanced-sequencing-tool.57860/)
 [Polymart]() Coming Soon!   
 
 Other Links   
