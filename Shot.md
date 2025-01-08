@@ -15,26 +15,26 @@ There are three Shot Types, each of which has unique options:
 ![Shot Examples]()
 
 ### Shot Commands
-> - `/frw shot create <name> <type>` 
+`/frw shot create <name> <type>` 
 >   Create a new shot, of the given type
 
-> - `/frw shot clone <name> <newName>` 
->   Create a copy of an existing shot
+`/frw shot clone <name> <newName>` 
+> Create a copy of an existing shot
 
-> - `/frw shot edit <name>` 
->   Open the Shot Edit GUI
+`/frw shot edit <name>` 
+> Open the Shot Edit GUI
 
-> - `/frw shot delete <name>` 
->   Delete a shot
+`/frw shot delete <name>` 
+> Delete a shot
 
-> - `/frw shot fire <name> atMe [N|E|S|W] [angle]`
->   Fire the given shot at your location, with the specified direction/angle (optional)
+`/frw shot fire <name> atMe [N|E|S|W] [angle]`
+> Fire the given shot at your location, with the specified direction/angle (optional)
 
-> - `/frw shot fire <name> atLocation [world] <x> <y> <z> [N|E|S|W] [angle]`
->   Fire the given shot at specified location, with the specified direction/angle (optional)
+`/frw shot fire <name> atLocation [world] <x> <y> <z> [N|E|S|W] [angle]`
+> Fire the given shot at specified location, with the specified direction/angle (optional)
 
-> - `/frw shot fire <name> atMortar <mortarName> [angle]`
->   Fire the given shot at given mortar, with specified angle (optional)
+`/frw shot fire <name> atMortar <mortarName> [angle]`
+> Fire the given shot at given mortar, with specified angle (optional)
 
 > All `<name>` parameters support folders - eg. `showName/shotName` will store the shot in a folder called `showName`   
 > These folders are displayed within the selector GUI when creating effects/sequences, and can be useful to organise your shots.   
