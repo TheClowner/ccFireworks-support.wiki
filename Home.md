@@ -1,7 +1,7 @@
 ![ccFireworks - Minecraft fireworks sequencer plugin](https://clownercraft.net/static/images/ccFireworks/ccFireworks-mainBanner.png)   
 
 [Support Discord Server](https://discord.gg/zr5jStNQAn)    
-[Buy on Spigot](https://www.spigotmc.org/resources/ccfireworks-%C2%BB-advanced-firework-sequencer-%C2%BB-1-20-1-21-4.121814/) ✪ [Buy on BuiltByBit](https://builtbybit.com/resources/ccfireworks-advanced-sequencing-tool.57860/) ✪ [Buy on Polymart]()   
+[Buy on Spigot](https://www.spigotmc.org/resources/ccfireworks-%C2%BB-advanced-firework-sequencer-%C2%BB-1-20-1-21-4.121814/) ✪ [Buy on BuiltByBit](https://builtbybit.com/resources/ccfireworks-advanced-sequencing-tool.57860/) ✪ [Buy on Polymart](https://polymart.org/resource/ccfireworks-sequening-tool.7064)   
 
 
 ## About ccFireworks
