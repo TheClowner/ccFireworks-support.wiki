@@ -22,11 +22,11 @@ General Information
 
 Key Concepts
 * [Shots](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)
- * [Shot Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-commands)
- * [Built-in Shot Types](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#built-in-shots)
+  * [Shot Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-commands)
+  * [Built-in Shot Types](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#built-in-shots)
 * [Effects](https://github.com/TheClowner/ccFireworks-support/wiki/Effect)
- * [Effecr Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#effect-commands)
- * [Built-in Effects](https://github.com/TheClowner/ccFireworks-support/wiki/Effect#built-in-effects)
+  * [Effect Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#effect-commands)
+  * [Built-in Effects](https://github.com/TheClowner/ccFireworks-support/wiki/Effect#built-in-effects)
 * [Mortars](https://github.com/TheClowner/ccFireworks-support/wiki/Mortar)
 * [Sequences](https://github.com/TheClowner/ccFireworks-support/wiki/Sequence)
 
