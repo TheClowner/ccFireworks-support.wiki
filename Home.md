@@ -8,7 +8,7 @@
 
 ccFireworks is a powerful sequencing tool for Minecraft Fireworks, allowing you to create stunning firework shows and pyromusical displays!
 
-![Demo Display Video](https://youtu.be/zhkbJVfhZJY)
+[![Demo Display Video](https://img.youtube.com/vi/zhkbJVfhZJY/0.jpg)](https://youtu.be/zhkbJVfhZJY)
 
 **Support is only offered for Minecraft servers running 1.20 through 1.21.4, and only Spigot or Paper.**
 **Other server forks are not officially supported.**
