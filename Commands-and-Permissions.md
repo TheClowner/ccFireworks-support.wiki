@@ -1,45 +1,80 @@
-The main command for ccFireworks is `/ccfirework` or one of it's aliases: `/ccfrw /ccfireworks /frw /fw`
+The main command for ccFireworks is `/frw` or one of it's aliases: `/ccfrw /ccfireworks /ccfirework /fw`
 
 To use ccFireworks, you need the **`ccFireworks.use`** permission.
-All commands, unless otherwise noted, should work from console and command blocks.    
 
-Folders
+All commands, unless otherwise noted, should work from console and command blocks.    
+Command arguments should tab-complete.
+
+**Folders**
 > All Shot, Effect, Mortar and Sequence names support folders, use `/` in the name to denote a folder - e.g. `myFolder/myShot`.
-> These folders are displayed in the Selector GUIs when editing Effects/Sequences, so are a good way to keep your shots organised
+> These folders are displayed in the Selector GUIs when editing Effects/Sequences, so are a good way to keep your shots organised.   
+> 
+> Folder contents don't always appear when tab-completing, if you've just typed a `/` press the right arrow key to see the tab-complete options. 
+
+Arguments in **`<>` are required**, _`[]` are optional_
 
 ### General Commands
-`/frw reload` - Reload all Shots/Effects/Mortars/Sequences from file
-`/frw help` - View help ingame
+`/frw reload`
+> Reload all Shots/Effects/Mortars/Sequences from file
+
+`/frw help`
+> View help ingame
 
 ### Shot
-`/frw shot create <name> <type>` - create a new shot    
-`/frw shot clone <oldShot> <newName>` - create a new shot as a copy of an existing shot    
-`/frw shot delete <name>` - delete a shot    
-`/frw shot edit <name>` - open the shot editor GUI    
+`/frw shot create <name> <type>`
+> Create a new shot, valid types are `ROCKET`, `PROJECTILE` or `PARTICLE`
 
-`/frw shot fire <name> atLocation [world] <x> <y> <z> <Direction - N|S|E|W> [angle]` - fire the shot at a specific location    
-`/frw shot fire <name> atMe <Direction N|S|E|W> [angle]` - fire a shot at your location *Player only*    
-`/frw shot fire <name> atMortar <mortarName> [angle]` - Fire a shot at a mortar    
+`/frw shot clone <name> <newName>`
+> Create a copy of an existing shot
 
-In the above commands, direction is which axis to base rotation on - i.e. N is North, S south, etc.     
-Angle is the offset of the shot, in degrees. 0.0 is vertical, negative values supported.    
-Multiple mortars can be specified with commas seperating `name1,name2,name3` etc.     
+`/frw shot delete <name>` 
+> Delete a shot    
+
+`/frw shot edit <name>` 
+> Open the shot editor GUI    
+
+`/frw shot fire <name> atMe [Direction N|S|E|W] [angle]` 
+> Fire a shot at your location *Player only*    
+
+`/frw shot fire <name> atLocation [world] <x> <y> <z> <Direction N|S|E|W> <angle>` 
+> Fire a shot at a specific location    
+
+`/frw shot fire <name> atMortar <mortarName> [angle]` 
+> Fire a shot at a Mortar    
+
+> `Direction` is a cardinal direction the audience is facing.
+> `Angle` is the angle the shot is fired at, 0 being vertical
+> Multiple mortars can be selected with comma seperation, e.g. `mortar1,mortar2,mortar3`
 
 ### Effect
-`/frw effect create <name>` - create a new effect    
-`/frw effect clone <oldEffect> <newName>` - create a new effect as a copy of an existing effect    
-`/frw effect delete <name>` - delete an effect    
-`/frw effect edit <name>` - open the effect editor GUI    
+`/frw effect create <name>` 
+> Create a new effect    
 
-`/frw effect fire <name> atLocation [world] <x> <y> <z> <Direction - N|S|E|W>` - fire the effect at a specific location    
-`/frw effect fire <name> atMe <Direction N|S|E|W>` - fire an effect at your location *Player only*    
-`/frw effect fire <name> atMortar <mortarName>` - Fire an effect at a mortar    
-In the above commands, direction is which axis to base rotation on - i.e. N is North, S south, etc.     
-Multiple mortars can be specified with commas seperating `name1,name2,name3` etc.     
+`/frw effect clone <oldEffect> <newName>` 
+> Create a copy of an existing effect    
+
+`/frw effect delete <name>` 
+> delete an effect    
+
+`/frw effect edit <name>` 
+> open the effect editor GUI    
+
+`/frw effect fire <name> atMe [Direction N|S|E|W]` 
+> Fire an effect at your location *Player only*    
+
+`/frw effect fire <name> atLocation [world] <x> <y> <z> <Direction N|S|E|W>` 
+> Fire an effect at a specific location    
+
+`/frw effect fire <name> atMortar <mortarName>` 
+> Fire an effect at a Mortar    
+
+> `Direction` is a cardinal direction the audience is facing.
+> Multiple mortars can be selected with comma seperation, e.g. `mortar1,mortar2,mortar3`
 
 ## Mortar Commands
 `/frw mortar create <name>`
-> Create a new mortar, at your current location.    Direction will be based on where you are facing
+> Create a new mortar, at your current location.    
+> Direction will be based on where you are facing
 
 `/frw mortar delete <name>`
 > Delete an existing mortar
@@ -52,8 +87,6 @@ Multiple mortars can be specified with commas seperating `name1,name2,name3` etc
 
 `/frw mortar setAngle <name> <Angle>`
 > Set the Mortar's firing angle offset
-
-Set the Mortar's firing angle offset
 
 ## Sequence Commands
 
