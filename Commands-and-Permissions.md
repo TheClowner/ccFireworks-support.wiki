@@ -1,7 +1,15 @@
 The main command for ccFireworks is `/ccfirework` or one of it's aliases: `/ccfrw /ccfireworks /frw /fw`
 
-To use ccFireworks, you need the `ccFireworks.use` permission.
+To use ccFireworks, you need the **`ccFireworks.use`** permission.
 All commands, unless otherwise noted, should work from console and command blocks.    
+
+Folders
+> All Shot, Effect, Mortar and Sequence names support folders, use `/` in the name to denote a folder - i.e. `myFolder/myShot`   
+> These folders are displayed in the Selector GUIs when editing Effects/Sequences, so are a good way to keep your shots organised
+
+### General Commands
+`/frw reload` - Reload all Shots/Effects/Mortars/Sequences from file
+`/frw help` - View help ingame
 
 ### Shot
 `/frw shot create <name> <type>` - create a new shot    
@@ -29,14 +37,37 @@ Multiple mortars can be specified with commas seperating `name1,name2,name3` etc
 In the above commands, direction is which axis to base rotation on - i.e. N is North, S south, etc.     
 Multiple mortars can be specified with commas seperating `name1,name2,name3` etc.     
 
-### Mortar
-`/frw mortar create <name>` - create a mortar    
-`/frw mortar delete <name>` - delete a mortar    
-`/frw mortar setLoc <name> [world] <x> <y> <z> <direction NSEW>` - set the location of a mortar, including which direction to apply angles in.     
+## Mortar Commands
+`/frw mortar create <MortarPath>`
+> Create a new mortar, at your current location.    Direction will be based on where you are facing
 
-### Sequence
-`/frw sequence create <name>` - Create a sequence   
-`/frw sequence delete <name>` - Delete a sequence   
-`/frw sequence edit <name>` - Open the Sequence editor GUI   
-`/frw sequence clone <name> <newName>` - Create a clone of a sequence   
-`/frw sequence fire <name>` - Trigger a sequence to fire it's cues   
+`/frw mortar delete <MortarPath>`
+> Delete an existing mortar
+
+`/frw mortar setLoc <MortarPath> [World] [X] [Y] [Z] [Direction] [Angle]`
+> Set in-game location, either uses your location or the given co-ords.
+
+`/frw mortar setDirection <MortarPath> <N|S|E|W>`
+> Set the Mortar's cardinal direction
+
+`/frw mortar setAngle <MortarPath> <Angle>`
+> Set the Mortar's firing angle offset
+
+Set the Mortar's firing angle offset
+
+## Sequence Commands
+
+`/frw sequence create <SequencePath>`
+> Create a new Sequence
+
+`/frw sequence clone <SequencePath> <NewPath>`
+> Create a copy of an existing Sequence
+
+`/frw sequence edit <SequencePath>`
+> Open the Sequence Editor GUI
+
+`/frw sequence delete <SequencePath>`
+> Delete an existing Sequence
+
+`/frw sequence fire <SequencePath>`
+> Trigger a sequence to fire
