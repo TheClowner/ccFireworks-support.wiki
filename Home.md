@@ -1,17 +1,37 @@
 ![ccFireworks - Minecraft fireworks sequencer plugin](https://clownercraft.net/static/images/ccFireworks/ccFireworks-mainBanner.png)   
 
 [Support Discord Server](https://discord.gg/zr5jStNQAn)    
-[Buy on Spigot]() ✪ [Buy on BuiltByBit]() ✪ [Buy on Polymart]()   
+[Buy on Spigot](https://www.spigotmc.org/resources/ccfireworks-%C2%BB-advanced-firework-sequencer-%C2%BB-1-20-1-21-4.121814/) ✪ [Buy on BuiltByBit]() ✪ [Buy on Polymart]()   
 
 
 ## About ccFireworks
 
-ccFireworks expands on vanilla fireworks to open up finer control for creating displays.    
-While this plugin aims to make fireworks *easier* some technical knowledge is still required.    
+ccFireworks is a powerful sequencing tool for Minecraft Fireworks, allowing you to create stunning firework shows and pyromusical displays!
 
-ccFireworks does not currently include an editor for vanilla rockets - you'll need to either craft fireworks manually or use another plugin to create vanilla effects. (eg. EssentialsX's `/firework` command or [FireWork Maker](https://www.spigotmc.org/resources/firework-maker.45768/))
+![Demo Display Video](https://youtu.be/zhkbJVfhZJY)
 
 **Support is only offered for Minecraft servers running 1.20 through 1.21.4, and only Spigot or Paper.**
 **Other server forks are not officially supported.**
 
 Originally built for the [Clownercraft Network](https://clownercraft.net/)
+
+## Contents
+General Information
+* [**Getting Started**](https://github.com/TheClowner/ccFireworks-support/wiki/Getting-Started)
+* [Commands and Permissions](https://github.com/TheClowner/ccFireworks-support/wiki/Commands-and-Permissions)
+
+Key Concepts
+* [Shots](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)
+ * [Shot Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-commands)
+ * [Built-in Shot Types](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#built-in-shots)
+* [Effects](https://github.com/TheClowner/ccFireworks-support/wiki/Effect)
+ * [Effecr Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#effect-commands)
+ * [Built-in Effects](https://github.com/TheClowner/ccFireworks-support/wiki/Effect#built-in-effects)
+* [Mortars](https://github.com/TheClowner/ccFireworks-support/wiki/Mortar)
+* [Sequences](https://github.com/TheClowner/ccFireworks-support/wiki/Sequence)
+
+Other
+* [Tips and Tricks](https://github.com/TheClowner/ccFireworks-support/wiki/Tips-&-Tricks)
+
+
+
