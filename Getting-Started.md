@@ -55,7 +55,7 @@ Now you've got somewhere to launch the fireworks, let's setup a sequence.
 Create your sequence using: `/frw sequence create <name>`   
 You can then open the sequence GUI with `/frw sequence edit <name>`   
 
-![Sequence Editor GUI Example](https://clownercraft.net/static/images/ccFireworks/SequenceEditor-Overview.png)
+![Sequence Editor GUI Example](https://clownercraft.net/static/images/ccFireworks/GUI/SequenceEditor-Overview.png)
 
 Within this gui, you can add **cues** to your sequence, each of which can be a **Shot**, **Effect** or another **Sequence**. 
 Each cue has it's own delay and angle controls, as well as selecting which mortar(s) it fires from.
