@@ -47,7 +47,7 @@ The direction you are facing also matters here, as the angle options in effects 
 Each mortar can also have a default angle - which can be useful for example to place positions around a wheel (like London do for their new year fireworks) or force your fireworks to always fan out.   
 Use the command `/frw mortar setAngle <name> <angle>` to do this. Angle should be a decimal number in degrees.  
 
-You can also use `/frw mortar setLoc <x> <y> <z>` to update the 
+You can also use `/frw mortar setLoc <x> <y> <z>` to update the location
 
 ## Create sequences
 Now you've got somewhere to launch the fireworks, let's setup a sequence.
