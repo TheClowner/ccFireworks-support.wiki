@@ -5,7 +5,7 @@ To use ccFireworks, you need the **`ccFireworks.use`** permission.
 All commands, unless otherwise noted, should work from console and command blocks.    
 Command arguments should tab-complete.
 
-**Folders**
+> **Folders**    
 > All Shot, Effect, Mortar and Sequence names support folders, use `/` in the name to denote a folder - e.g. `myFolder/myShot`.
 > These folders are displayed in the Selector GUIs when editing Effects/Sequences, so are a good way to keep your shots organised.   
 > 
