@@ -12,7 +12,6 @@
 
 ## Effect Design
 * Randomness is your friend! Fireworks in the real world rarely fire at exactly the same angle, height or speed, keeping some randomness will help your display feel more real.
-* 
 
 ## Display Sequence
 * Not everything has to be in the air! Many shows, particularly **pyromusicals**, have a large number of lower effects, such as comets, fountains or mines. 
@@ -23,10 +22,9 @@
   * 
 * Be wary of going too big. Sadly Minecraft's particle limit can be quite restrictive, so you may find things look much more impressive with less fireworks/simpler effects overall. 
 
-
 ## Minecraft Limitations
 * In Java Edition, the maximum view distance of firework explosions is 64 blocks. 
-* The vanilla firework trail (i.e. the white particles) can be seen within ?? blocks.
+* The vanilla firework trail (i.e. the white particles) can be seen within 32 blocks.
 * Minecraft has a particle limit of 16,384 particles. Exceeding this will cause your fireworks to disappear faster than expected/not display correctly. The table below shows the approximate particle counts for each vanilla firework shape:
   | Firework Shape | Plain | With Trail |
   |----------------|-------|------------|
@@ -35,4 +33,3 @@
   | Star.          | 122   | ~1600      |
   | Creeper.       | 266   | ~3500      |
   | Burst          | 72    | ~930       |
-* 
