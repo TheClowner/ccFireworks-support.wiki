@@ -4,7 +4,7 @@ To use ccFireworks, you need the **`ccFireworks.use`** permission.
 All commands, unless otherwise noted, should work from console and command blocks.    
 
 Folders
-> All Shot, Effect, Mortar and Sequence names support folders, use `/` in the name to denote a folder - i.e. `myFolder/myShot`   
+> All Shot, Effect, Mortar and Sequence names support folders, use `/` in the name to denote a folder - e.g. `myFolder/myShot`.
 > These folders are displayed in the Selector GUIs when editing Effects/Sequences, so are a good way to keep your shots organised
 
 ### General Commands
@@ -38,36 +38,36 @@ In the above commands, direction is which axis to base rotation on - i.e. N is N
 Multiple mortars can be specified with commas seperating `name1,name2,name3` etc.     
 
 ## Mortar Commands
-`/frw mortar create <MortarPath>`
+`/frw mortar create <name>`
 > Create a new mortar, at your current location.    Direction will be based on where you are facing
 
-`/frw mortar delete <MortarPath>`
+`/frw mortar delete <name>`
 > Delete an existing mortar
 
-`/frw mortar setLoc <MortarPath> [World] [X] [Y] [Z] [Direction] [Angle]`
+`/frw mortar setLoc <name> [World] [X] [Y] [Z] [Direction] [Angle]`
 > Set in-game location, either uses your location or the given co-ords.
 
-`/frw mortar setDirection <MortarPath> <N|S|E|W>`
+`/frw mortar setDirection <name> <N|S|E|W>`
 > Set the Mortar's cardinal direction
 
-`/frw mortar setAngle <MortarPath> <Angle>`
+`/frw mortar setAngle <name> <Angle>`
 > Set the Mortar's firing angle offset
 
 Set the Mortar's firing angle offset
 
 ## Sequence Commands
 
-`/frw sequence create <SequencePath>`
+`/frw sequence create <name>`
 > Create a new Sequence
 
-`/frw sequence clone <SequencePath> <NewPath>`
+`/frw sequence clone <name> <newName>`
 > Create a copy of an existing Sequence
 
-`/frw sequence edit <SequencePath>`
+`/frw sequence edit <name>`
 > Open the Sequence Editor GUI
 
-`/frw sequence delete <SequencePath>`
+`/frw sequence delete <name>`
 > Delete an existing Sequence
 
-`/frw sequence fire <SequencePath>`
+`/frw sequence fire <name>`
 > Trigger a sequence to fire
