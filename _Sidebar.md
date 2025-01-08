@@ -1,0 +1,25 @@
+[Wiki Home](https://github.com/TheClowner/ccFireworks-support/wiki/Home)
+
+[**Getting Started**](https://github.com/TheClowner/ccFireworks-support/wiki/Getting-Started)
+
+[Commands and Permissions](https://github.com/TheClowner/ccFireworks-support/wiki/Commands-and-Permissions)   
+[Tips and Tricks](https://github.com/TheClowner/ccFireworks-support/wiki/Tips-&-Tricks)   
+
+Key Concepts
+* [Shots](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)
+  * [Shot Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-commands)
+  * [Built-in Shot Types](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#built-in-shots)
+* [Effects](https://github.com/TheClowner/ccFireworks-support/wiki/Effect)
+  * [Effect Commands](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#effect-commands)
+  * [Built-in Effects](https://github.com/TheClowner/ccFireworks-support/wiki/Effect#built-in-effects)
+* [Mortars](https://github.com/TheClowner/ccFireworks-support/wiki/Mortar)
+* [Sequences](https://github.com/TheClowner/ccFireworks-support/wiki/Sequence)
+
+Store Pages   
+[SpigotMC](https://www.spigotmc.org/resources/ccfireworks-%C2%BB-advanced-firework-sequencer-%C2%BB-1-20-1-21-4.121814/)   
+[BuiltByBit]() Coming Soon!   
+[Polymart]() Coming Soon!   
+
+Other Links   
+[Issue Tracker](https://github.com/TheClowner/ccFireworks-support/issues)   
+[Support Discord](https://discord.gg/zr5jStNQAn)   
