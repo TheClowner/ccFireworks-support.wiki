@@ -9,7 +9,8 @@ Command arguments should tab-complete.
 > All Shot, Effect, Mortar and Sequence names support folders, use `/` in the name to denote a folder - e.g. `myFolder/myShot`.
 > These folders are displayed in the Selector GUIs when editing Effects/Sequences, so are a good way to keep your shots organised.   
 > 
-> Folder contents don't always appear when tab-completing, if you've just typed a `/` press the right arrow key to see the tab-complete options. 
+> Folder contents don't always appear when tab-completing.    
+> If you've just typed a `/` press the right arrow key to see the tab-complete options. 
 
 Arguments in **`<>` are required**, _`[]` are optional_
 
@@ -42,8 +43,8 @@ Arguments in **`<>` are required**, _`[]` are optional_
 `/frw shot fire <name> atMortar <mortarName> [angle]` 
 > Fire a shot at a Mortar    
 
-> `Direction` is a cardinal direction the audience is facing.
-> `Angle` is the angle the shot is fired at, 0 being vertical
+> `Direction` is a cardinal direction the audience is facing.    
+> `Angle` is the angle the shot is fired at, 0 being vertical.   
 > Multiple mortars can be selected with comma seperation, e.g. `mortar1,mortar2,mortar3`
 
 ### Effect
@@ -68,7 +69,7 @@ Arguments in **`<>` are required**, _`[]` are optional_
 `/frw effect fire <name> atMortar <mortarName>` 
 > Fire an effect at a Mortar    
 
-> `Direction` is a cardinal direction the audience is facing.
+> `Direction` is a cardinal direction the audience is facing.    
 > Multiple mortars can be selected with comma seperation, e.g. `mortar1,mortar2,mortar3`
 
 ## Mortar Commands
