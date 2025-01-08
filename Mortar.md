@@ -15,7 +15,6 @@ Angles set in Effects and Sequences are then added to this angle.
 `/frw mortar delete <MortarPath>`
 > Delete an existing mortar
 
-Mortar Settings:
 `/frw mortar setLoc <MortarPath> [World] [X] [Y] [Z] [Direction] [Angle]`
 > Set in-game location, either uses your location or the given co-ords.
 
