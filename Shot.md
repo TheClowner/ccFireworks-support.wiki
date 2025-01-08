@@ -15,8 +15,8 @@ There are three Shot Types, each of which has unique options:
 ![Shot Examples]()
 
 ### Shot Commands
-`/frw shot create <name> <type>` 
->   Create a new shot, of the given type
+`/frw shot create <name> <type>`    
+Create a new shot, of the given type
 
 `/frw shot clone <name> <newName>`    
 Create a copy of an existing shot
