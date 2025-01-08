@@ -11,6 +11,8 @@ The Sequence GUI can display 9 cues at a time, but there is no limit on the numb
 
 As sequences can trigger other sequences, larger shows may benefit from being split into smaller sub-sequences for easier editing. 
 
+![Sequence Editor GUI Example](https://clownercraft.net/static/images/ccFireworks/GUI/SequenceEditor-Overview.png)
+
 ## Sequence Commands
 
 `/frw sequence create <SequencePath>`
