@@ -21,6 +21,9 @@ Arguments in **`<>` are required**, _`[]` are optional_
 `/frw help`
 > View help ingame
 
+`/frw rocketEditor`
+> Edit vanilla firework effects (Creates a new firework, or mimics the rocket you hold)
+
 ### Shot
 `/frw shot create <name> <type>`
 > Create a new shot, valid types are `ROCKET`, `PROJECTILE` or `PARTICLE`
