@@ -3,9 +3,9 @@
 * In the real world, larger fireworks are set further back from the crowd, with smaller effects closer. This is primarily for safety as the larger effects are more dangerous, but following this can add extra realism. 
 * You'll often find you need more positions in the front for smaller fireworks, and fewer for the larger ones. 
 * Having an odd number of positions allows you to keep an single centre point.
-* For realism, you can include a safety zone and fallout area, in the real world these will be at least 25m around the firework area.   
+* For realism, you can include a safety zone and fallout area, in the real world these will be at least 25m (more likely at least 50m for professional displays) around the firework area.   
   The safety zone can often take the form of natural features, like a lake or river. 
-* Make sure your spectators are within 64 blocks of all the mortars, as this is how far firework explosions can render.
+* Make sure your spectators are within 64 blocks of all the mortars, as this is how far firework explosions can render. _Unless you adjust the `entity-tracking-range` setting on both the server and client. _
 
 ![Launch Field Layout Example](https://clownercraft.net/static/images/ccFireworks/ccFireworks-firingLayoutExample.png)
 > An example field layout, similar to the one used for ccFireworks' demo displays
@@ -19,7 +19,6 @@
   Displays often have several 'fake' finale's throughout - wherer you build up to what seems like the end, before dropping back and doing it again. This can make your display very engaging, and is particularly common when timed to music. 
 * Be selective with effects, height and colours
   * If you stick to a colour palette for a section, this both makes the display more cohesive, but means you can have a powerful moment when you break from the status quo. The same can apply with the types of effect, height and angles. 
-  * 
 * Be wary of going too big. Sadly Minecraft's particle limit can be quite restrictive, so you may find things look much more impressive with less fireworks/simpler effects overall. 
 
 ## Minecraft Limitations
