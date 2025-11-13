@@ -7,12 +7,11 @@ Built in shots, as much as possible, follow real-world naming of firework effect
 
 ### Shot Types
 
-There are three Shot Types, each of which has unique options:
+There are four Shot Types, each of which has unique options:
 - `ROCKET` - Aerial firework explosion (i.e. vanilla rocket). i.e. Shells
 - `PROJECTILE` - Launch any minecraft entity into the air. i.e. Comets
 - `PARTICLE` - Spawns particle-based fireworks. i.e. Fountains, Strobe
-
-![Shot Examples]()
+- **New in 1.2.0** `HYBRID` - Uses other shots as an explosion [Read More](https://github.com/TheClowner/ccFireworks-support/wiki/Hybrid-Shots)
 
 ### Shot Commands
 `/frw shot create <name> <type>`    
@@ -27,10 +26,10 @@ Open the Shot Edit GUI
 `/frw shot delete <name>`    
 Delete a shot
 
-`/frw shot fire <name> atMe [N|E|S|W] [angle]`    
+`/frw shot fire <name> atMe [direction] [angle]`    
 Fire the given shot at your location, with the specified direction/angle (optional)
 
-`/frw shot fire <name> atLocation [world] <x> <y> <z> [N|E|S|W] [angle]`    
+`/frw shot fire <name> atLocation [world] <x> <y> <z> [direction] [angle]`    
 Fire the given shot at specified location, with the specified direction/angle (optional)
 
 `/frw shot fire <name> atMortar <mortarName> [angle]`    
@@ -44,7 +43,7 @@ Fire the given shot at given mortar, with specified angle (optional)
 ccFireworks has a GUI based shot editor - which allows you to change the following options:   
 *Depending on shot type/settings, not all options have an effect*
 
-![Shot Editor GUI]()
+![Shot Editor GUI](https://clownercraft.net/static/images/ccFireworks/GUI/Shot-AngleRandom.png)
 
 * **Flight Time**: How long the shot flies through the air before exploding.
 * **Flight Time Random**: A random factor applied to the shot's flight time.
