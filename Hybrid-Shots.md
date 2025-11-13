@@ -38,7 +38,7 @@ Each 'sub shot' has the following options:
 There are over 2000 built in hybrid shots, mostly replicating real world firework shell effects. 
 
 These are grouped by type, with different particle trails and colours within, the main types included so far are:
-- **Peony **Shells (Small, Medium, Large and Extra Large)
+- **Peony** Shells (Small, Medium, Large and Extra Large)
 - **Dahlia** Shells (Small, Medium, Large and Extra Large)
 - **Ring** Shells (Small, Medium, Large and Extra Large)
 - **Chrysanthemum** Shells (Small, Medium, Large and Extra Large)
