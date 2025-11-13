@@ -1,9 +1,9 @@
 [Wiki Home](https://github.com/TheClowner/ccFireworks-support/wiki/Home)
 
-[**Getting Started**](https://github.com/TheClowner/ccFireworks-support/wiki/Getting-Started)
-
-[Commands and Permissions](https://github.com/TheClowner/ccFireworks-support/wiki/Commands-and-Permissions)   
-[Tips and Tricks](https://github.com/TheClowner/ccFireworks-support/wiki/Tips-&-Tricks)   
+* [**Getting Started**](https://github.com/TheClowner/ccFireworks-support/wiki/Getting-Started)
+* [Developer API](https://github.com/TheClowner/ccFireworks-support/wiki/Developer-API)
+* [Commands and Permissions](https://github.com/TheClowner/ccFireworks-support/wiki/Commands-and-Permissions)   
+* [Tips and Tricks](https://github.com/TheClowner/ccFireworks-support/wiki/Tips-&-Tricks)   
 
 Key Concepts
 * [Shots](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)
@@ -16,10 +16,10 @@ Key Concepts
 * [Sequences](https://github.com/TheClowner/ccFireworks-support/wiki/Sequence)
 
 Store Pages   
-[SpigotMC](https://www.spigotmc.org/resources/ccfireworks-%C2%BB-advanced-firework-sequencer-%C2%BB-1-20-1-21-4.121814/)   
-[BuiltByBit](https://builtbybit.com/resources/ccfireworks-advanced-sequencing-tool.57860/)    
-[Polymart](https://polymart.org/resource/ccfireworks-sequening-tool.7064)    
+- [SpigotMC](https://www.spigotmc.org/resources/ccfireworks-%C2%BB-advanced-firework-sequencer-%C2%BB-1-20-1-21-4.121814/)   
+- [BuiltByBit](https://builtbybit.com/resources/ccfireworks-advanced-sequencing-tool.57860/)    
+- [Polymart](https://polymart.org/resource/ccfireworks-sequening-tool.7064)    
 
-Other Links   
-[Issue Tracker](https://github.com/TheClowner/ccFireworks-support/issues)   
-[Support Discord](https://discord.gg/zr5jStNQAn)   
+# Other Links   
+- [Issue Tracker](https://github.com/TheClowner/ccFireworks-support/issues)   
+- [Support Discord](https://discord.gg/zr5jStNQAn)   
