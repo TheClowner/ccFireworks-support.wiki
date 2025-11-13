@@ -5,7 +5,7 @@
 * Having an odd number of positions allows you to keep an single centre point.
 * For realism, you can include a safety zone and fallout area, in the real world these will be at least 25m (more likely at least 50m for professional displays) around the firework area.   
   The safety zone can often take the form of natural features, like a lake or river. 
-* Make sure your spectators are within 64 blocks of all the mortars, as this is how far firework explosions can render. _Unless you adjust the `entity-tracking-range` setting on both the server and client. _
+* Make sure your spectators are within 64 blocks of all the mortars, as this is how far firework explosions can render. _Unless you adjust the `entity-tracking-range` setting on both the server and client._
 
 ![Launch Field Layout Example](https://clownercraft.net/static/images/ccFireworks/ccFireworks-firingLayoutExample.png)
 > An example field layout, similar to the one used for ccFireworks' demo displays
