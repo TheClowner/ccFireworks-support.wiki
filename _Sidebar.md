@@ -7,7 +7,7 @@
 ## Key Concepts
 * [Shots](https://github.com/TheClowner/ccFireworks-support/wiki/Shot)
   * [Shot Types](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-types)
-    * [Rodcket](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-types)
+    * [Rocket](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-types)
     * [Projectile](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-types)
     * [Particle](https://github.com/TheClowner/ccFireworks-support/wiki/Shot#shot-types)
     * [Hybrid](https://github.com/TheClowner/ccFireworks-support/wiki/Hybrid-Shots)
