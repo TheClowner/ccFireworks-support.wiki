@@ -22,7 +22,8 @@
 * Be wary of going too big. Sadly Minecraft's particle limit can be quite restrictive, so you may find things look much more impressive with less fireworks/simpler effects overall. 
 
 ## Minecraft Limitations
-* In Java Edition, the maximum view distance of firework explosions is 64 blocks. 
+* In Java Edition, the default view distance of firework explosions is 64 blocks.     
+  > You can increase this with the `entity-broadcast-range-percentage` in your server.properties **and** the 'Entity Distance' setting in your client video settings. You need to adjust both in order to see from further distances. 
 * The vanilla firework trail (i.e. the white particles) can be seen within 32 blocks.
 * Minecraft has a particle limit of 16,384 particles. Exceeding this will cause your fireworks to disappear faster than expected/not display correctly. The table below shows the approximate particle counts for each vanilla firework shape:
   | Firework Shape | Plain | With Trail |
