@@ -9,12 +9,12 @@ This shot type uses other shot(s) as an explosion, allowing for creating larger 
 The shot editor includes additional controls to add what shots are used for the explosion as well as the below options:
 
 - **Master Direction**
-> An adjustment of the direction for all sub shots. 
-> A random factor can be applied up to ±180°
+  > An adjustment of the direction for all sub shots. 
+  > A random factor can be applied up to ±180°
 
 - **Master Angle**
-> An adjustment of the angle for all sub shots. 
-> A random factor can be applied up to ±180°
+  > An adjustment of the angle for all sub shots. 
+  > A random factor can be applied up to ±180°
 
 ### Sub Shot Controls
 Each 'sub shot' has the following options:
