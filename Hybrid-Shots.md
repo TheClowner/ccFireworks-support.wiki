@@ -8,32 +8,31 @@ This shot type uses other shot(s) as an explosion, allowing for creating larger 
 
 The shot editor includes additional controls to add what shots are used for the explosion as well as the below options:
 
-- **Master Direction**
+**Master Direction**
   > An adjustment of the direction for all sub shots. 
   > A random factor can be applied up to ±180°
 
-- **Master Angle**
+**Master Angle**
   > An adjustment of the angle for all sub shots. 
   > A random factor can be applied up to ±180°
 
 ### Sub Shot Controls
 Each 'sub shot' has the following options:
 
-- **Quantity** and **Quantity Random**
-> How many of this shot are spawned when the shell explodes
-> A random factor can be applied
+**Quantity** and **Quantity Random**
+  > How many of this shot are spawned when the shell explodes
+  > A random factor can be applied
 
-- **Direction**
-> The rotation of the shot in the y axis (i.e. facing North/East/South/West). 
-> A random factor can be applied up to ±180° 
+**Direction**
+  > The rotation of the shot in the y axis (i.e. facing North/East/South/West). 
+  > A random factor can be applied up to ±180° 
 
-- **Angle**
-> The rotation of the shot in the vertical axis
-> A random factor can be applied up to ±180° 
+**Angle**
+  > The rotation of the shot in the vertical axis
+  > A random factor can be applied up to ±180° 
 
-- **Follow Parent Direction**
-> Toggle whether the sub shot should match it's parent direction and angle before applying the sub-shot settings/randomness. 
-
+**Follow Parent Direction**
+  > Toggle whether the sub shot should match it's parent direction and angle before applying the sub-shot settings/randomness. 
 
 ## Built In Hybrid Shots
 There are over 2000 built in hybrid shots, mostly replicating real world firework shell effects. 
